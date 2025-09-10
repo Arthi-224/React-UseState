@@ -1,23 +1,23 @@
-import logo from './logo.svg';
+
 import './App.css';
+import Cart from './components/state/Cart';
+import Count from './components/state/Count';
+import Effect from './components/state/Effect';
+import Git from './components/Git';
+
 
 function App() {
+
+  
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <Count/>
+   <Cart/>
+   
+   <Git/>
+   
+
+
     </div>
   );
 }

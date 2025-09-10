@@ -1,0 +1,27 @@
+img{
+ display: flex;
+ width: 200px;
+ height: auto;
+ flex-direction: row;
+ margin-top: 50px;
+ border: 1px solid cadetblue;
+
+
+
+
+}
+.photo{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  
+
+
+}
+h2{
+    text-align: center;
+}
+h1{
+
+    
+}

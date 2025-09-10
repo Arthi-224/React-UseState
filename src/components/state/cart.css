@@ -1,0 +1,37 @@
+.pro{
+  border: 1px solid crimson;
+  width: 300px;
+  position: relative;
+  left: 450px;
+  text-align: center;
+  background-color: bisque;
+  border-radius: 7px;
+  margin: 10px 10px 10px 10px;
+  
+
+
+}
+.del{
+  background-color: red;
+
+
+}
+.all{
+   margin: 20px  0px 0px 585px;
+   background-color: darkblue;
+   color: aliceblue;
+
+
+
+}
+.set{
+    margin: 20px 0px 0px 600px;
+    background-color: darkblue;
+    color: aliceblue;
+}
+h1{
+  text-align: center;
+   color: darkolivegreen;
+   text-decoration: underline;
+
+}
